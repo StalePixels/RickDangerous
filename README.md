@@ -4,6 +4,16 @@ Rick Dangerous, by Core Design for Firebird, on the ZX Spectrum Next. This is an
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The title, with the choice of controls"> <img src="docs/screenshots/boulder.png" width="256" height="192" alt="Rick runs from the boulder in the jungle"> <img src="docs/screenshots/castle.png" width="256" height="192" alt="Rick shoots at a guard in the castle, beside a prisoner">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Rick Dangerous Enhancer](https://spun.nextbestnetwork.com/catalogue/t4mkua). On a Next with SPUN:
+
+```
+.spun get t4mkua
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/t4mkua/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/rick_dangerous](https://www.stalepixels.com/dev/spooge/rick_dangerous/).
+
 You need the original game as `Rick Dangerous.dsk`, the +3 disk. The program reads everything of the game from that file, and has none of it itself.
 
 ## Play
