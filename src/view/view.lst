@@ -1,0 +1,8 @@
+view.c
+map.c
+things.c
+start.c
+tables.c
+row.asm
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_save.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c

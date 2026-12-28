@@ -1,0 +1,302 @@
+{
+ "regions": [
+  {
+   "name": "all",
+   "page": 48,
+   "first": "0x5E00",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 97792,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 102656,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 107520,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 112384,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 117248,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 122112,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 126976,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 131840,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 136704,
+     "length": 4096
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "tiles0",
+   "region": "all",
+   "page": 54,
+   "pages": 2,
+   "pictures": [
+    "tiles0"
+   ]
+  },
+  {
+   "name": "tiles1",
+   "region": "all",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles1"
+   ]
+  },
+  {
+   "name": "font",
+   "region": "all",
+   "page": 58,
+   "pages": 1,
+   "pictures": [
+    "font"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "jungle",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "egypt",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "castle",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "base",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "font",
+   "first": 0,
+   "count": 16
+  }
+ ],
+ "pictures": [
+  {
+   "id": "tiles0/p0",
+   "region": "all",
+   "address": "0x7100",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p1",
+   "region": "all",
+   "address": "0x7200",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p2",
+   "region": "all",
+   "address": "0x7300",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p3",
+   "region": "all",
+   "address": "0x7400",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p4",
+   "region": "all",
+   "address": "0x7500",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p5",
+   "region": "all",
+   "address": "0x7600",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p6",
+   "region": "all",
+   "address": "0x7700",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles0/p7",
+   "region": "all",
+   "address": "0x7800",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "tiles1/p0",
+   "region": "all",
+   "address": "0x7A00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p1",
+   "region": "all",
+   "address": "0x7B00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p2",
+   "region": "all",
+   "address": "0x7C00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p3",
+   "region": "all",
+   "address": "0x7D00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p4",
+   "region": "all",
+   "address": "0x7E00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p5",
+   "region": "all",
+   "address": "0x7F00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p6",
+   "region": "all",
+   "address": "0x8000",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "tiles1/p7",
+   "region": "all",
+   "address": "0x8100",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 256,
+   "sets": [
+    "castle"
+   ]
+  },
+  {
+   "id": "font/letters",
+   "region": "all",
+   "address": "0x9E95",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 336,
+   "sets": [
+    "font"
+   ]
+  }
+ ],
+ "data": []
+}
